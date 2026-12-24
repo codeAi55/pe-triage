@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+
+# Samples: never commit binaries to this repository
+samples/
+*.exe
+*.dll
+*.sys
+*.bin
+
+# Editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
