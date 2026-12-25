@@ -107,4 +107,3 @@ python -m ruff format --check .
 ## License
 
 MIT — see [LICENSE](LICENSE).
-<!-- docs-refresh-note -->
